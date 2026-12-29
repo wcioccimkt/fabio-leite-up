@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fabioleiteup.netlify.app/sitemap.xml
